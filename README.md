@@ -4,7 +4,7 @@
 
 [![Open to Work](https://img.shields.io/badge/open%20to%20work-available-green?style=flat-square)](https://github.com/gleey)
 [![Role](https://img.shields.io/badge/Full--Stack%20%2B%20AI%20Engineer-2563EB?style=flat-square)](https://github.com/gleey)
-[![Focus](https://img.shields.io/badge/focus-AI%20%2F%20LLM%20%2F%20Computer%20Vision-F97316?style=flat-square)](https://github.com/gleey)
+[![Focus](https://img.shields.io/badge/focus-AI%20%2F%20LLM%20%2F%20Website-F97316?style=flat-square)](https://github.com/gleey)
 [![Followers](https://img.shields.io/github/followers/gleey?label=followers&color=6366f1&style=flat-square)](https://github.com/gleey?tab=followers)
 [![Repos](https://img.shields.io/badge/17%20public%20repos-0F172A?style=flat-square)](https://github.com/gleey?tab=repositories)
 
@@ -130,11 +130,8 @@ Small, focused utilities built for real workflow problems — all local-first an
 
 I'm always up for discussing an interesting product problem, a research collaboration, or a full-stack role.
 
-[![Email](https://img.shields.io/badge/email-YOUR_EMAIL-ef4444?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/email-gracianotilaar@gmail.com-ef4444?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![GitHub](https://img.shields.io/badge/GitHub-gleey-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gleey)
-
-> ⚠️ **Before publishing:** replace the `YOUR_EMAIL` and `YOUR_LINKEDIN` placeholders above with your real details, then also set your bio, location, and website in your [GitHub profile settings](https://github.com/settings/profile).
 
 ---
 
