@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Gleey — Graciano Tilaar, Full-Stack and AI Engineer">
+  <defs>
+    <linearGradient id="bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f6f8fa" />
+    </linearGradient>
+    <radialGradient id="g1-l" cx="78%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="g2-l" cx="62%" cy="76%" r="28%">
+      <stop offset="0%" stop-color="#8250df" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-l">
+      <rect x="0.5" y="0.5" width="859" height="219" rx="12" />
+    </clipPath>
+    <pattern id="grid-l" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e5e9ef" stroke-width="0.6" opacity="0.55" />
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .f1 { animation: reveal 0.6s ease-out 0.05s both; }
+    .f2 { animation: reveal 0.6s ease-out 0.18s both; }
+    .f3 { animation: reveal 0.6s ease-out 0.30s both; }
+    .f4 { animation: reveal 0.6s ease-out 0.42s both; }
+    .cur { animation: blink 1.1s steps(2, start) infinite; }
+    .live { animation: pulse 2.4s ease-in-out infinite; }
+    .e1 { stroke-dasharray: 268.7; animation: draw1 4.8s ease-in-out infinite; }
+    .e2 { stroke-dasharray: 167.3; animation: draw2 4.8s ease-in-out 1.2s infinite; }
+    .b1 { animation: float 6s ease-in-out infinite; }
+    .b2 { animation: float 7s ease-in-out 1.4s infinite; }
+    @keyframes reveal { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @keyframes draw1 { 0% { stroke-dashoffset: 268.7; opacity: 0.25; } 35%, 70% { stroke-dashoffset: 0; opacity: 0.95; } 100% { stroke-dashoffset: -268.7; opacity: 0.25; } }
+    @keyframes draw2 { 0% { stroke-dashoffset: 167.3; opacity: 0.25; } 35%, 70% { stroke-dashoffset: 0; opacity: 0.95; } 100% { stroke-dashoffset: -167.3; opacity: 0.25; } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .f1, .f2, .f3, .f4, .cur, .live, .e1, .e2, .b1, .b2 { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <g clip-path="url(#clip-l)">
+    <rect width="860" height="220" fill="url(#bg-l)" />
+    <rect width="860" height="220" fill="url(#grid-l)" />
+    <rect width="860" height="220" fill="url(#g1-l)" />
+    <rect width="860" height="220" fill="url(#g2-l)" />
+    <g fill="none">
+      <path d="M520 148 L576 92 L650 104 L714 152 L796 122" stroke="#d0d7de" stroke-width="1.2" />
+      <path d="M576 92 L624 44 L758 66 L796 122" stroke="#d0d7de" stroke-width="1.2" />
+      <path d="M520 148 L602 178 L714 152" stroke="#d0d7de" stroke-width="1.1" stroke-dasharray="3 4" />
+      <path d="M650 104 L758 66" stroke="#d0d7de" stroke-width="1.2" />
+      <path d="M650 104 L624 44" stroke="#d0d7de" stroke-width="1.1" stroke-dasharray="3 4" />
+      <path d="M520 148 L576 92 L650 104 L758 66" stroke="#0969da" stroke-width="1.8" class="e1" />
+      <path d="M650 104 L714 152 L796 122" stroke="#8250df" stroke-width="1.6" class="e2" />
+    </g>
+    <circle r="3" fill="#0969da">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M520 148 L576 92 L650 104 L758 66" />
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2.8" fill="#8250df">
+      <animateMotion dur="3.6s" begin="1.1s" repeatCount="indefinite" path="M650 104 L714 152 L796 122" />
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.85;1" dur="3.6s" begin="1.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="650" cy="104" r="9" fill="none" stroke="#0969da" stroke-width="1.4">
+      <animate attributeName="r" values="9;24" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.65;0" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="758" cy="66" r="8" fill="none" stroke="#8250df" stroke-width="1.3">
+      <animate attributeName="r" values="8;22" dur="3.2s" begin="1.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;0" dur="3.2s" begin="1.6s" repeatCount="indefinite" />
+    </circle>
+    <g class="b1">
+      <circle cx="520" cy="148" r="5.5" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+      <text x="520" y="168" text-anchor="middle" font-size="9.5" fill="#57606a" class="mono">data</text>
+    </g>
+    <g>
+      <circle cx="576" cy="92" r="6" fill="#ffffff" stroke="#1b7c83" stroke-width="2" />
+      <text x="576" y="79" text-anchor="middle" font-size="9.5" fill="#57606a" class="mono">parse</text>
+    </g>
+    <g class="b2">
+      <circle cx="624" cy="44" r="4.8" fill="#ffffff" stroke="#8250df" stroke-width="1.8" />
+      <text x="624" y="31" text-anchor="middle" font-size="9.5" fill="#57606a" class="mono">ch.n</text>
+    </g>
+    <g>
+      <circle cx="650" cy="104" r="8.5" fill="#0969da" stroke="#ffffff" stroke-width="2" />
+      <text x="650" y="128" text-anchor="middle" font-size="10" font-weight="600" fill="#0969da" class="mono">graph</text>
+    </g>
+    <g class="b1">
+      <circle cx="758" cy="66" r="7" fill="#8250df" stroke="#ffffff" stroke-width="2" />
+      <text x="758" y="49" text-anchor="middle" font-size="10" fill="#57606a" class="mono">llm</text>
+    </g>
+    <g class="b2">
+      <circle cx="602" cy="178" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="1.8" />
+      <text x="602" y="196" text-anchor="middle" font-size="9.5" fill="#57606a" class="mono">sql</text>
+    </g>
+    <g>
+      <circle cx="714" cy="152" r="6" fill="#ffffff" stroke="#0969da" stroke-width="2" />
+      <text x="714" y="172" text-anchor="middle" font-size="9.5" fill="#57606a" class="mono">api</text>
+    </g>
+    <g class="b1">
+      <circle cx="796" cy="122" r="5.5" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+      <text x="796" y="142" text-anchor="middle" font-size="9.5" fill="#57606a" class="mono">ui</text>
+    </g>
+    <g class="f1">
+      <rect x="38" y="28" width="162" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+      <circle cx="54" cy="40" r="3.6" fill="#1a7f37" class="live" />
+      <text x="66" y="44" font-size="11" fill="#24292f" class="mono">open to work · ID</text>
+    </g>
+    <g class="f2">
+      <text x="38" y="102" class="sans">
+        <tspan font-size="40" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Gleey</tspan>
+        <tspan dx="12" dy="-3" font-size="14" fill="#6e7781" class="mono">Graciano Tilaar</tspan>
+      </text>
+    </g>
+    <g class="f3">
+      <text x="38" y="135" font-size="16" font-weight="600" fill="#0969da" class="mono">&gt; Full-Stack &amp; AI Engineer<tspan dx="3" class="cur">_</tspan></text>
+    </g>
+    <g class="f4">
+      <text x="38" y="166" font-size="13" fill="#57606a" class="sans">Data model → LLM pipeline → API → interface.</text>
+      <text x="38" y="188" font-size="11.5" fill="#6e7781" class="mono">Indonesia · Next.js · Python · PostgreSQL</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="219" rx="12" fill="none" stroke="#d0d7de" stroke-width="1" />
+</svg>
