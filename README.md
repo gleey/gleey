@@ -9,9 +9,9 @@
 I build end-to-end web platforms, chatbots, and computer-vision systems — from relational schema design and LLM pipelines to reliable APIs and clean interfaces. Based in Indonesia · fluent in Indonesian and English.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,js,dart,php,nextjs,react,tailwind,flask,flutter&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,js,dart,php,nextjs,react,tailwind,flask,flutter&theme=light" />
-  <img alt="Core stack: TypeScript, Python, JavaScript, Dart, PHP, Next.js, React, Tailwind CSS, Flask, Flutter" src="https://skillicons.dev/icons?i=ts,py,js,dart,php,nextjs,react,tailwind,flask,flutter&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=light" />
+  <img alt="Core stack: TypeScript, Python, JavaScript, Dart, PHP, Next.js, React, Tailwind CSS, Flask, Flutter" src="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=light" />
 </picture>
 
 ---
@@ -21,12 +21,8 @@ I build end-to-end web platforms, chatbots, and computer-vision systems — from
 ### [Constella](https://github.com/gleey/constella) `Active`
 A temporal knowledge graph for manga and manhwa that maps characters, factions, and alliances — revealing relationships **only up to the chapter you've read** so future plot points are never sent to the browser.
 
-`Next.js 16` · `TypeScript` · `Prisma` · `PostgreSQL` · `Cytoscape.js` · `Tailwind CSS` · `Gemini AI`
-
 ### [BPS Sulawesi Utara WhatsApp Chatbot](https://github.com/gleey/chatbot-bps-sulut)
 A hybrid AI + rule-based WhatsApp assistant for statistical consultation and public-service complaints, featuring an operator dashboard, HMAC-verified webhooks, and a no-AI fallback mode.
-
-`Python` · `Flask` · `Waitress` · `Google Gemini API` · `Meta WhatsApp Cloud API` · `Fonnte` · `SQLite` · `Bootstrap`
 
 <sub>More projects, ML experiments, and local-first utilities → <a href="https://github.com/gleey?tab=repositories">all repositories</a></sub>
 
