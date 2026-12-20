@@ -8,6 +8,12 @@
 
 I build end-to-end web platforms, chatbots, and computer-vision systems — from relational schema design and LLM pipelines to reliable APIs and clean interfaces. Based in Indonesia · fluent in Indonesian and English.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,js,dart,php,nextjs,react,tailwind,flask,flutter&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,js,dart,php,nextjs,react,tailwind,flask,flutter&theme=light" />
+  <img alt="Core stack: TypeScript, Python, JavaScript, Dart, PHP, Next.js, React, Tailwind CSS, Flask, Flutter" src="https://skillicons.dev/icons?i=ts,py,js,dart,php,nextjs,react,tailwind,flask,flutter&theme=light" />
+</picture>
+
 ---
 
 ## Featured Projects
@@ -23,18 +29,6 @@ A hybrid AI + rule-based WhatsApp assistant for statistical consultation and pub
 `Python` · `Flask` · `Waitress` · `Google Gemini API` · `Meta WhatsApp Cloud API` · `Fonnte` · `SQLite` · `Bootstrap`
 
 <sub>More projects, ML experiments, and local-first utilities → <a href="https://github.com/gleey?tab=repositories">all repositories</a></sub>
-
----
-
-## Tech Stack
-
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | TypeScript · Python · JavaScript · Dart · PHP · SQL |
-| **Web & Mobile** | Next.js · React · Tailwind CSS · Cytoscape.js · Flask · Bootstrap · Flutter |
-| **Data & Infra** | PostgreSQL · Prisma · SQLite · REST APIs · Webhooks · Linux · Git |
-| **AI & Vision** | Google Gemini API · LLM pipelines & prompt routing · Knowledge graphs · OpenCV |
-| **Integrations** | WhatsApp Cloud API · Fonnte · AniList / MangaUpdates / MangaDex / Kitsu · BPS Web API |
 
 ---
 
