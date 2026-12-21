@@ -8,11 +8,13 @@
 
 I build end-to-end web platforms and mobile/desktop application — from relational schema design and LLM pipelines to reliable APIs and clean interfaces. Based in Indonesia · fluent in Indonesian and English.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=light" />
-  <img alt="Core stack: TypeScript, Python, JavaScript, Dart, PHP, Next.js, React, Tailwind CSS, Flask, Flutter" src="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=light" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=light" />
+    <img alt="Core stack: TypeScript, Python, JavaScript, Dart, PHP, Next.js, React, Tailwind CSS, Flask, Flutter" src="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Cdart%2Cphp%2Cnextjs%2Creact%2Ctailwind%2Cflask%2Cflutter&theme=light" />
+  </picture>
+</div>
 
 ---
 
